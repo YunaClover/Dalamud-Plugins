@@ -21,33 +21,6 @@
     "IconUrl": "https://github.com/YunaClover/LMeter/blob/main/LMeter/icon.png"
   },
     {
-        "Author": "Aireil,Nuko",
-        "Name": "FF Logs Viewer(CN)",
-        "Punchline": "View FF Logs ranking percentiles in-game.",
-        "Description": "View FF Logs ranking percentiles in-game. Add a context menu to open someone's logs. Layout, style, stats, default metric, and more are all customizable in the settings.",
-        "Changelog": "更新7.5默认布局",
-        "InternalName": "FFLogsViewer",
-        "AssemblyVersion": "2.4.3.0",
-        "RepoUrl": "https://github.com/NukoOoOoOoO/FFLogsViewer",
-        "ApplicableVersion": "any",
-        "Tags": [
-            "FFLogs"
-        ],
-        "DalamudApiLevel": 15,
-        "IconUrl": "https://github.com/Aireil/FFLogsViewer/raw/master/res/icon.png",
-        "ImageUrls": [
-            "https://github.com/Aireil/FFLogsViewer/raw/master/res/image1.png",
-            "https://github.com/Aireil/FFLogsViewer/raw/master/res/image2.png"
-        ],
-        "DownloadLinkInstall": "https://github.com/YunaClover/FFLogsViewer/releases/download/2.4.3.0/latest.zip",
-        "IsHide": false,
-        "IsTestingExclusive": false,
-        "DownloadLinkTesting": "https://github.com/YunaClover/FFLogsViewer/releases/download/2.4.3.0/latest.zip",
-        "DownloadLinkUpdate": "https://github.com/YunaClover/FFLogsViewer/releases/download/2.4.3.0/latest.zip",
-        "DownloadCount": 0,
-        "LastUpdate": "0"
-    },
-    {
     "Author": "Yuna",
     "Name": "艾欧泽亚售楼中心",
     "Punchline": "游戏内显示房屋抽取信息",
@@ -66,31 +39,28 @@
     "DownloadLinkInstall": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
     "DownloadLinkTesting": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
     "DownloadLinkUpdate": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
+},
+    {
+    "Author": "Yuna",
+    "Name": "FF14内存清理",
+    "Punchline": "定时清理游戏占用内存",
+    "Description": "",
+    "InternalName": "FFXIV Memreduct",
+    "AssemblyVersion": "1.0.0",
+    "TestingAssemblyVersion": "1.0.0",
+    "RepoUrl": "https://github.com/YunaClover/FFXIV-Memreduct",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": "False",
+    "IsTestingExclusive": "False",
+    "DownloadCount": 0,
+    "LastUpdate": 0,
+    "LoadPriority": 69420,
+    "DownloadLinkInstall": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
     
-  },
-  {
-  "Author": "Usagi",
-  "Name": "IINACT",
-  "InternalName": "IINACT",
-  "AssemblyVersion": "2.10.4.0",
-  "TestingAssemblyVersion": "2.10.4.0",
-  "Description": "A plugin to run the FFXIV_ACT_Plugin in an ACT-like environment with a heavily modified port of Overlay Plugin for modern .NET",
-  "ApplicableVersion": "any",
-  "RepoUrl": "https://github.com/marzent/IINACT",
-  "Tags": [
-    "parsing",
-    "plugin",
-    "ACT"
-  ],
-  "DalamudApiLevel": 15,
-  "LoadPriority": 0,
-  "IconUrl": "https://raw.githubusercontent.com/marzent/IINACT/master/images/icon.png",
-  "Punchline": "A parsing plugin.",
-  "IsHide": "False",
-  "IsTestingExclusive": "False",
-  "DownloadLinkInstall": "https://github.com/YunaClover/IINACT/releases/download/2.10.4.0/latest.zip",
-  "DownloadLinkTesting": "https://github.com/YunaClover/IINACT/releases/download/2.10.4.0/latest.zip",
-  "DownloadLinkUpdate": "https://github.com/YunaClover/IINACT/releases/download/2.10.4.0/latest.zip"
-}  
+  }
+    
     
 ]
