@@ -1,5 +1,5 @@
 [
-    {
+  {
     "Author": "Lichie",
     "Name": "LMeter",
     "Punchline": "游戏内ACT伤害显示",
@@ -20,7 +20,7 @@
     "DownloadLinkUpdate": "https://github.com/YunaClover/LMeter/releases/download/0.4.4.5/latest.zip",
     "IconUrl": "https://github.com/YunaClover/LMeter/blob/main/LMeter/icon.png"
   },
-    {
+  {
     "Author": "Yuna",
     "Name": "艾欧泽亚售楼中心",
     "Punchline": "游戏内显示房屋抽取信息",
@@ -38,16 +38,16 @@
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
     "DownloadLinkTesting": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip",
-},
-    {
+    "DownloadLinkUpdate": "https://github.com/YunaClover/FFhouse/releases/download/1.0.0.5/latest.zip"
+  },
+  {
     "Author": "Yuna",
     "Name": "FF14内存清理",
     "Punchline": "定时清理游戏占用内存",
     "Description": "",
-    "InternalName": "FFXIV Memreduct",
-    "AssemblyVersion": "1.0.0",
-    "TestingAssemblyVersion": "1.0.0",
+    "InternalName": "MemSweep",
+    "AssemblyVersion": "1.0.0.0",
+    "TestingAssemblyVersion": "1.0.0.0",
     "RepoUrl": "https://github.com/YunaClover/FFXIV-Memreduct",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
@@ -58,9 +58,6 @@
     "LoadPriority": 69420,
     "DownloadLinkInstall": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
     "DownloadLinkTesting": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip",
-    
+    "DownloadLinkUpdate": "https://github.com/YunaClover/FFXIV-Memreduct/releases/download/v1.0.0/latest.zip"
   }
-    
-    
 ]
